@@ -1,9 +1,11 @@
 #include<stdio.h>
 int main(){
-    long long a, b,t;
-    scanf("%lld", &t);
-    while(scanf("%lld%lld", &a, &b)>t&&t>0){
-        printf("%lld\n", a + b);
-    }
-    return 0;
+     int t;
+     long long int a,b;
+     scanf("%d",&t);
+     while(t--){
+          scanf("%lld %lld",&a,&b);
+          printf("%lld\n",a+b);
+     }
+     return 0;
 }
